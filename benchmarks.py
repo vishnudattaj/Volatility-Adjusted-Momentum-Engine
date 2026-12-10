@@ -5,7 +5,7 @@ END_DATE = "2024-11-04"
 INITIAL_CAPITAL = 70000
 
 sp500 = yf.download(
-    "^GSPC",
+    "SPY",
     start=START_DATE,
     end="2024-11-05",
     auto_adjust=True
