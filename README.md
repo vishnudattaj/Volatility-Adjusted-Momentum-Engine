@@ -1,6 +1,7 @@
 # Volatility-Adjusted Momentum Engine
 
 A quantitative backtesting framework for evaluating volatility-adjusted momentum strategies with dynamic position sizing. The strategy combines 50/200-day moving-average signals with Garman-Klass volatility estimates to identify stable upward trends, while a 200-day trend filter helps identify favorable market regimes. Capital is allocated inversely to asset volatility to reduce portfolio risk, with dynamic rebalancing to minimize cash drag. The backtesting engine incorporates liquidity screening and next-open execution to avoid lookahead bias. Evaluated on U.S. equities from 2012 to 2024, the strategy achieved an 11.6% CAGR, 14.7% annualized volatility, a Sharpe ratio of 0.688, and a maximum drawdown of 29.3%. Compared to the S&P 500 (SPY), the strategy reduced volatility by 10.9% and maximum drawdown by 13.1%, at the cost of lower absolute and risk-adjusted returns.
+
 ---
 
 ## How It Works  
